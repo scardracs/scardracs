@@ -78,9 +78,9 @@ Class '95, Italian Linux enthusiast focusing on **kernel development**, **hardwa
 
 ### 🔭 Recent Activity
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#369](https://github.com/OpenGamingCollective/asusctl/pull/369) in [OpenGamingCollective/asusctl](https://github.com/OpenGamingCollective/asusctl)
-2. ❌ Closed PR [#421](https://github.com/OpenGamingCollective/asusctl/pull/421) in [OpenGamingCollective/asusctl](https://github.com/OpenGamingCollective/asusctl)
-3. ❌ Closed PR [#442](https://github.com/OpenGamingCollective/asusctl/pull/442) in [OpenGamingCollective/asusctl](https://github.com/OpenGamingCollective/asusctl)
-4. 💪 Opened PR [#26](https://github.com/OpenGamingCollective/linux-unstable/pull/26) in [OpenGamingCollective/linux-unstable](https://github.com/OpenGamingCollective/linux-unstable)
-5. ❌ Closed PR [#50](https://github.com/Schabo/orbis-reframe/pull/50) in [Schabo/orbis-reframe](https://github.com/Schabo/orbis-reframe)
+1. 🗣 Commented on [#26](https://github.com/OpenGamingCollective/linux-unstable/pull/26#issuecomment-7304312072) in [OpenGamingCollective/linux-unstable](https://github.com/OpenGamingCollective/linux-unstable)
+2. ❌ Closed PR [#369](https://github.com/OpenGamingCollective/asusctl/pull/369) in [OpenGamingCollective/asusctl](https://github.com/OpenGamingCollective/asusctl)
+3. ❌ Closed PR [#421](https://github.com/OpenGamingCollective/asusctl/pull/421) in [OpenGamingCollective/asusctl](https://github.com/OpenGamingCollective/asusctl)
+4. ❌ Closed PR [#442](https://github.com/OpenGamingCollective/asusctl/pull/442) in [OpenGamingCollective/asusctl](https://github.com/OpenGamingCollective/asusctl)
+5. 💪 Opened PR [#26](https://github.com/OpenGamingCollective/linux-unstable/pull/26) in [OpenGamingCollective/linux-unstable](https://github.com/OpenGamingCollective/linux-unstable)
 <!--END_SECTION:activity-->
