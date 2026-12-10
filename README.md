@@ -53,16 +53,16 @@ Class '95, Italian Linux enthusiast focusing on **kernel development**, **hardwa
 
 ### 📊 GitHub Activity & Stats
 
-<div align="center">
+<p>
   <table border="0" cellpadding="0" cellspacing="0">
     <img src="https://raw.githubusercontent.com/scardracs/scardracs/output/github-stats.svg?v=4" alt="GitHub Stats" width="495" height="245" />
   </table>
-</div>
+</p>
 
 ---
 
 ### 💬 Random Developer Quote
-<p align="center">
+<p>
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Programming Quote" />
 </p>
 
