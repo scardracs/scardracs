@@ -29,7 +29,6 @@ Class '95, Italian Linux enthusiast focusing on **kernel development**, **hardwa
 #### 💻 Hardware & System Tooling
 * **[asusctl](https://github.com/OpenGamingCollective/asusctl)** — Contributor to the system daemon and tools for controlling ASUS ROG laptop features on Linux.
 * **[linux](https://lore.kernel.org/all/?q=scardracs@disroot.org)** — Linux kernel contributions/comments.
-* **[davinci-resolve-studio](https://github.com/scardracs/davinci-resolve-studio)** — Packaging files for DaVinci Resolve Studio on Arch Linux.
 
 #### 🌀 CachyOS & Arch
 * Active user and supporter of CachyOS, leveraging aggressive compiler optimizations (x86-64-{v3,v4} and znver4).
