@@ -55,11 +55,7 @@ Class '95, Italian Linux enthusiast focusing on **kernel development**, **hardwa
 
 <div align="center">
   <table border="0" cellpadding="0" cellspacing="0">
-    <tr>
-      <td valign="top">
-        <img src="https://raw.githubusercontent.com/scardracs/scardracs/output/github-stats.svg?v=4" alt="GitHub Stats" width="495" height="245" />
-      </td>
-    </tr>
+    <img src="https://raw.githubusercontent.com/scardracs/scardracs/output/github-stats.svg?v=4" alt="GitHub Stats" width="495" height="245" />
   </table>
 </div>
 
@@ -67,7 +63,7 @@ Class '95, Italian Linux enthusiast focusing on **kernel development**, **hardwa
 
 ### 💬 Random Developer Quote
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Programming Quote" width="839" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Programming Quote" />
 </p>
 
 ---
