@@ -66,9 +66,9 @@ Class '95, Italian Linux enthusiast focusing on **kernel development**, **hardwa
 
 ### 🔭 Recent Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#470](https://github.com/OpenGamingCollective/asusctl/issues/470#issuecomment-7668468068) in [OpenGamingCollective/asusctl](https://github.com/OpenGamingCollective/asusctl)
-2. ❗ Opened issue [#84](https://github.com/Schabo/orbis-reframe/issues/84) in [Schabo/orbis-reframe](https://github.com/Schabo/orbis-reframe)
-3. ℹ️ Labeled issue [#84](https://github.com/Schabo/orbis-reframe/issues/84) in [Schabo/orbis-reframe](https://github.com/Schabo/orbis-reframe)
-4. ❌ Closed PR [#384](https://github.com/OpenGamingCollective/asusctl/pull/384) in [OpenGamingCollective/asusctl](https://github.com/OpenGamingCollective/asusctl)
-5. ❌ Closed PR [#422](https://github.com/OpenGamingCollective/asusctl/pull/422) in [OpenGamingCollective/asusctl](https://github.com/OpenGamingCollective/asusctl)
+1. 🗣 Commented on [#5948](https://github.com/thesofproject/linux/issues/5948#issuecomment-7691722581) in [thesofproject/linux](https://github.com/thesofproject/linux)
+2. 🗣 Commented on [#470](https://github.com/OpenGamingCollective/asusctl/issues/470#issuecomment-7668468068) in [OpenGamingCollective/asusctl](https://github.com/OpenGamingCollective/asusctl)
+3. ❗ Opened issue [#84](https://github.com/Schabo/orbis-reframe/issues/84) in [Schabo/orbis-reframe](https://github.com/Schabo/orbis-reframe)
+4. ℹ️ Labeled issue [#84](https://github.com/Schabo/orbis-reframe/issues/84) in [Schabo/orbis-reframe](https://github.com/Schabo/orbis-reframe)
+5. ❌ Closed PR [#384](https://github.com/OpenGamingCollective/asusctl/pull/384) in [OpenGamingCollective/asusctl](https://github.com/OpenGamingCollective/asusctl)
 <!--END_SECTION:activity-->
